@@ -1,0 +1,9 @@
+fastapi==0.165.2
+uvicorn[standard]==0.56.0
+sqlalchemy==2.1.10
+psycopg[binary]==3.3.9
+pydantic-settings==2.16.4
+openai==3.66.0
+chromadb==1.5.9
+httpx==0.29.0
+pytest==9.2.0
